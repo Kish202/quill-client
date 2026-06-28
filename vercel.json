@@ -3,7 +3,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://quill-api-ozmm.onrender.com/api/:path*"
+      "destination": "https://quillserver-xmax.onrender.com/api/:path*"
     },
     { "source": "/sec-efts/:path*", "destination": "https://efts.sec.gov/:path*" },
     { "source": "/sec-data/:path*", "destination": "https://data.sec.gov/:path*" },
