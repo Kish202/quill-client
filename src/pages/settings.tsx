@@ -92,7 +92,7 @@ export default function SettingsPage() {
 
         <Card icon={Database} title="Data source">
           <Row label="Provider" value="SEC EDGAR (data.sec.gov)" />
-          <Row label="Companies indexed" value="83 insurers" />
+          <Row label="Companies indexed" value="82 insurers" />
           <Row label="Rate limit" value="10 requests / sec" />
           <Row label="Caching" value="Server-side, 10–60 min revalidate" />
         </Card>
